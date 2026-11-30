@@ -1,4 +1,5 @@
 # Multi-City Weather Service
+![City](docs/city.jpg)
 
 *A weather app in Java 25 that fetches live conditions from the Open-Meteo API for multiple cities.*
 
