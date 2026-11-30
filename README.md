@@ -8,6 +8,7 @@
 - [Features](#features)
 - [Overview](#overview)
 - [Usage](#usage)
+- [Project Structure](#project-structure)
 - [Citations](#citations)
 
 ## Features
@@ -55,6 +56,32 @@ mvn test
 | `quit` | Exits the program | `quit` |
 
 Known cities: Chicago, Los Angeles, New York.
+
+## Project Structure
+
+```
+CS342_Weather_Starter/
+├── pom.xml                              # Maven build configuration
+├── README.md
+├── .gitignore
+└── src/
+    ├── main/java/weather/
+    │   ├── Main.java                    # Starts the app
+    │   ├── cli/
+    │   │   └── WeatherCli.java          # Command-line interface
+    │   ├── model/
+    │   │   ├── Location.java            # A place to get weather for
+    │   │   └── WeatherData.java         # Weather results
+    │   ├── provider/
+    │   │   ├── WeatherDataProvider.java        # Interface for weather data sources
+    │   │   └── OpenMeteoWeatherProvider.java   # Gets data from the Open-Meteo API
+    │   └── service/
+    │       └── WeatherService.java      # Coordinates providers and returns weather
+    └── test/java/weather/
+        ├── FakeWeatherProvider.java     # Fake data source for testing
+        ├── WeatherCLITest.java          # Tests for the command-line interface
+        └── WeatherServiceTest.java      # Tests for the service layer
+```
 
 ## Citations
 
